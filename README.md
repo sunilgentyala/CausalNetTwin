@@ -17,7 +17,7 @@ CausalNetTwin is a reproducible research artifact for evaluating counterfactual,
 
 ## Correction notice
 
-The numerical results previously shown here came from a simulator in which each method's accuracy, safety rejection, rollback detection and counterfactual error were set by hand-chosen parameters (`src/causalnettwin/config.py`, `simulator.py`). They are not experimental results and should not be cited as evidence of performance. A measured evaluation is being prepared.
+The numerical results previously shown here came from a simulator in which each method's accuracy, safety rejection, rollback detection and counterfactual error were set by hand-chosen parameters (`src/causalnettwin/config.py`, `simulator.py`). They are not experimental results and should not be cited as evidence of performance. Measured results from an emulated leaf-spine testbed, with code and episode logs, are in [`testbed/`](testbed/README.md).
 
 ## Core capabilities
 
@@ -41,6 +41,7 @@ Windows PowerShell users can run `scripts/run_all.ps1`. Linux and macOS users ca
 
 ## Repository layout
 
+- `testbed/`: measured emulation testbed, episode logs and results
 - `src/causalnettwin/`: simulator, safety gate, statistical analysis, and rollback logic
 - `experiments/`: reproducible benchmark entry point and configuration
 - `tests/`: unit and reproducibility tests

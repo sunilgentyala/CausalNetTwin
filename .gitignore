@@ -5,3 +5,10 @@ __pycache__/
 build/
 dist/
 *.egg-info/
+
+# unpublished manuscript files
+paper/
+*.docx
+*.pdf
+*.tex
+models.joblib
