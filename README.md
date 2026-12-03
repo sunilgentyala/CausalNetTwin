@@ -58,7 +58,8 @@ The included benchmark is a deterministic structural and event-driven research s
 |---|---|
 | **Sunil Gentyala** *(corresponding author)* | HCLTech |
 | **Suresh Kumar Darisi** | Rocket Software |
-| **Akhila Kasturi** | HCLTech |
+| **Akhila Kasturi** | Research Analyst Lead (formerly HCLTech), Hyderabad |
+| **Floriano Caprio** | Università Campus Bio-Medico di Roma |
 
 ## How to Cite
 
@@ -66,7 +67,7 @@ If you use CausalNetTwin Research Artifact in your research, please cite the sof
 
 ```bibtex
 @software{gentyala2026causalnettwin,
-  author    = {Gentyala, Sunil and Darisi, Suresh Kumar and Kasturi, Akhila},
+  author    = {Gentyala, Sunil and Darisi, Suresh Kumar and Kasturi, Akhila and Caprio, Floriano},
   title     = {CausalNetTwin Research Artifact},
   year      = {2026},
   version   = {0.1.0},

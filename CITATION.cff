@@ -9,7 +9,10 @@ authors:
     given-names: Suresh Kumar
   - family-names: Kasturi
     given-names: Akhila
-    affiliation: HCLTech, Dallas, TX, USA
+    affiliation: Research Analyst Lead (formerly HCLTech), Hyderabad, India
+  - family-names: Caprio
+    given-names: Floriano
+    affiliation: Università Campus Bio-Medico di Roma, Rome, Italy
 version: 0.1.0
 date-released: 2026-07-23
 license: Apache-2.0
