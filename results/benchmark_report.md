@@ -1,3 +1,5 @@
+> **Correction notice.** These figures are output of hand-chosen simulator parameters, not experimental results. Do not cite them as evidence of performance.
+
 # Generated Benchmark Report
 
 Configuration: 30 seeds, 600 control windows, six scenarios, six methods, and 1,080 trial summaries.
